@@ -3,9 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "setup": "bash scripts/setup-macos.sh",
+    "dev": "bash scripts/start.sh --background && next dev",
+    "dev:next": "next dev",
     "build": "next build",
     "start": "next start",
+    "phonecast": "bash scripts/start.sh --background && next build && next start",
+    "stop": "bash scripts/stop.sh",
+    "test:stream": "bash scripts/test-stream.sh",
     "lint": "eslint"
   },
   "dependencies": {

@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# phonecast runtime
+.phonecast.pids
+/bin/
+/vendor/
+/share/

@@ -1,0 +1,12 @@
+api:
+  listen: "127.0.0.1:1984"
+  origin: "*"
+
+webrtc:
+  listen: ":8555/tcp"
+  candidates:
+    - 127.0.0.1:8555/tcp
+
+streams:
+  phone:
+    - exec:ffmpeg -hide_banner -loglevel warning -protocol_whitelist file,udp,rtp -fflags nobuffer -flags low_delay -analyzeduration 0 -probesize 32 -i config/phone.sdp -c copy -f mpegts -
